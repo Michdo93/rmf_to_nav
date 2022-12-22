@@ -1,0 +1,9 @@
+<?xml version='1.0' ?>
+<launch>
+
+  
+  <include file="$(find-pkg-share rmf_to_nav)/launch/barista_1_rmf_to_nav.launch.xml"/>
+  <include file="$(find-pkg-share rmf_to_nav)/launch/barista_2_rmf_to_nav.launch.xml"/>
+
+
+</launch>
