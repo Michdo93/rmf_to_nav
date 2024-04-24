@@ -28,6 +28,7 @@ install(DIRECTORY
 install(PROGRAMS
   scripts/rmf_to_nav.py
   scripts/rmf_to_nav_v2.py
+  scripts/rmf_to_nav_v3.py
   scripts/dummy_robot_path_requests.py
   DESTINATION lib/${PROJECT_NAME}
 )
